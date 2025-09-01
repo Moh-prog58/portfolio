@@ -1,0 +1,121 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #1e1e1e;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 5px solid #eee;
+}
+
+.logo {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #007acc;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+.btn:hover {
+  background: #131313;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  margin-top: 400px;
+  border-top: 5px solid #eee;
+}
+
+footer a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #007acc;
+}
+
+/* Center content on other pages */
+.page-content {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.page-content h1 {
+  margin-bottom: 20px;
+}
+
+.page-content p, .page-content ul {
+  margin-bottom: 20px;
+}
+/* Dark Mode Styles */
+.dark-mode {
+  background: #111;
+  color: #eee;
+}
+
+.dark-mode a {
+  color: #80c0ff;
+}
+
+.dark-mode .btn {
+  background: #eee;
+  color: #111;
+}
+
